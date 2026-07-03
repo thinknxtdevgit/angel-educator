@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="?attr/colorPrimary"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <ImageButton
+        android:id="@+id/btnDrawer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Open Drawer"
+        android:src="@drawable/menu"
+        app:tint="?attr/colorOnPrimary" />
+
+    <TextView
+        android:id="@+id/topbar_title"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="ThinkNEXT Pro"
+        android:textColor="?attr/colorOnPrimary"
+        android:textSize="18sp"
+         />
+
+    <ImageButton
+        android:id="@+id/btnNotification"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Notifications"
+        android:src="@drawable/notification"
+        app:tint="?attr/colorOnPrimary" />
+
+</LinearLayout>

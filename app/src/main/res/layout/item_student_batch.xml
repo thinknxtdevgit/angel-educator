@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:orientation="vertical"
+    android:background="?attr/android:colorBackground"
+    android:padding="16dp">
+
+    <!-- Batch Code (Title) -->
+    <TextView
+        android:id="@+id/tvBatchCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Batch Code"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorOnSurface" />
+
+    <!-- Course Name -->
+    <TextView
+        android:id="@+id/tvCourseName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Course Name"
+        android:textSize="15sp"
+        android:textColor="?attr/colorOnSurface"
+        android:layout_marginTop="4dp" />
+
+    <!-- Trainer Name -->
+    <TextView
+        android:id="@+id/tvTrainerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trainer Name"
+        android:textSize="14sp"
+        android:textColor="?attr/colorOnSurface"
+        android:layout_marginTop="2dp" />
+
+    <!-- Attendance Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/tvAttendancePer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Attendance 75%"
+            android:textSize="13sp"
+            android:textColor="?attr/colorOnSurface" />
+
+        <TextView
+            android:id="@+id/tvAttendanceStats"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15 / 20"
+            android:textSize="13sp"
+            android:textColor="?attr/colorOnSurface" />
+    </LinearLayout>
+
+    <!-- Progress Bar -->
+    <ProgressBar
+        android:id="@+id/pbAttendance"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="6dp"
+        android:max="100"
+        android:progress="75"
+        android:progressDrawable="@drawable/progress_drawable"
+        android:indeterminate="false" />
+
+</LinearLayout>

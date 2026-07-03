@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_marginLeft="5dp"
+    android:layout_margin="5dp"
+    android:paddingStart="15dp"
+    android:gravity="center_vertical">
+
+    <TextView
+        android:id="@+id/text1"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Student Name"
+        android:paddingStart="15dp"
+        android:textSize="16sp"/>
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvStudentProgress"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="0/0 (0%)"-->
+<!--        android:textSize="12sp"-->
+<!--        android:textColor="?attr/colorOnSurface"-->
+<!--        android:layout_marginEnd="8dp"/>-->
+
+    <androidx.appcompat.widget.AppCompatCheckBox
+        android:id="@+id/cbAttendance"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        app:buttonTint="?attr/colorPrimary"
+        android:focusable="false"
+        android:clickable="false"
+        android:paddingEnd="15dp"/>
+
+
+
+</LinearLayout>

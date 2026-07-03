@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.EducatorApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Night-specific overrides (optional) -->
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_onPrimary</item>
+
+        <item name="colorSecondary">@color/md_secondary</item>
+        <item name="colorOnSecondary">@color/md_onSecondary</item>
+
+        <item name="android:colorBackground">#2C2B2B</item>
+        <item name="colorSurface">@color/md_surface</item>
+
+        <item name="colorOnBackground">@color/md_onBackground</item>
+        <item name="colorOnSurface">@color/md_onSurface</item>
+
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+    </style>
+</resources>

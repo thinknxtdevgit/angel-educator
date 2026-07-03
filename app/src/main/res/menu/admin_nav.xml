@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/adminHomeFragment"
+        android:icon="@drawable/home"
+        android:title="Home" />
+    <item
+        android:id="@+id/adminCoursesFragment"
+        android:icon="@drawable/batch"
+        android:title="Courses" />
+    <item
+        android:id="@+id/adminTrainersFragment"
+        android:icon="@drawable/teacher"
+        android:title="Trainers" />
+    <item
+        android:id="@+id/adminStudentsFragment"
+        android:icon="@drawable/student"
+        android:title="Students" />
+    <item
+        android:id="@+id/adminProfileFragment"
+        android:icon="@drawable/profile"
+        android:title="Profile" />
+</menu>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center">
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:contentDescription="TODO"
+        android:scaleType="fitXY"
+        android:layout_gravity="center"
+        android:src="@drawable/emptyfolder"
+        app:tint="?attr/colorOnSecondary"/>
+
+    <TextView
+        android:id="@+id/tvEmptyMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Not Available"
+        android:textSize="20sp"
+        android:textColor="?attr/colorOnSurface"
+        android:gravity="center"
+        />
+</LinearLayout>

@@ -1,0 +1,48 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?attr/android:colorBackground"
+    android:padding="16dp"
+    android:gravity="center">
+
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:scaleType="fitXY"
+        android:layout_gravity="center"
+        android:src="@drawable/emptyfolder" />
+
+    <TextView
+        android:id="@+id/tvEmptyMessage"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Not Available"
+        android:textSize="20sp"
+        android:textColor="#63656A"
+        android:gravity="center"
+        />
+    <TextView
+        android:id="@+id/tvEmptyDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Not Available"
+        android:textSize="12sp"
+        android:textColor="#63656A"
+        android:gravity="center"
+        />
+    <TextView
+        android:id="@+id/link"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Linkage"
+        android:textColor="?attr/colorPrimary"
+
+        android:gravity="center"
+    />
+    <androidx.fragment.app.FragmentContainerView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/fragmentContainer"
+        />
+</LinearLayout>

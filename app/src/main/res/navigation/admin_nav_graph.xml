@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/admin_nav_graph"
+    app:startDestination="@id/adminHomeFragment">
+
+<!--    <fragment-->
+<!--        android:id="@+id/adminHomeFragment"-->
+<!--        android:name="com.example.educatorapp.AdminDashboard.AdminHomeFragment"-->
+<!--        android:label="fragment_admin_home"-->
+<!--        tools:layout="@layout/fragment_admin_home" />-->
+<!--        -->
+<!--    <fragment-->
+<!--        android:id="@+id/adminCoursesFragment"-->
+<!--        android:name="com.example.educatorapp.AdminDashboard.AdminCoursesFragment"-->
+<!--        android:label="fragment_admin_courses"-->
+<!--        tools:layout="@layout/fragment_admin_courses" />-->
+<!--        -->
+<!--    <fragment-->
+<!--        android:id="@+id/adminTrainersFragment"-->
+<!--        android:name="com.example.educatorapp.AdminDashboard.AdminTrainersFragment"-->
+<!--        android:label="fragment_admin_trainers"-->
+<!--        tools:layout="@layout/fragment_admin_trainers" />-->
+<!--        -->
+<!--    <fragment-->
+<!--        android:id="@+id/adminStudentsFragment"-->
+<!--        android:name="com.example.educatorapp.AdminDashboard.AdminStudentsFragment"-->
+<!--        android:label="fragment_admin_students"-->
+<!--        tools:layout="@layout/fragment_teacher_students" />-->
+<!--        -->
+<!--    <fragment-->
+<!--        android:id="@+id/adminProfileFragment"-->
+<!--        android:name="com.example.educatorapp.AdminDashboard.AdminProfileFragment"-->
+<!--        android:label="fragment_admin_profile"-->
+<!--        tools:layout="@layout/fragment_admin_profile" />-->
+</navigation>

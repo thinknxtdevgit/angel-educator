@@ -1,0 +1,39 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="?attr/android:colorBackground"
+    android:layout_marginBottom="10dp"
+    android:paddingStart="12dp"
+
+    >
+
+    <TextView
+        android:id="@+id/tvBatchCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:textColor="?attr/colorOnSurface"
+        android:text="Batch Code" />
+
+    <TextView
+        android:id="@+id/tvCourseName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="?attr/colorOnSurface"
+        android:text="Course Name" />
+
+    <TextView
+        android:id="@+id/tvTrainerName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Trainer Name"
+        android:textColor="?attr/colorOnSurface"
+        android:textSize="12sp"
+        android:textAlignment="textEnd"
+        android:paddingEnd="10dp"
+        android:layout_marginTop="4dp" />
+</LinearLayout>

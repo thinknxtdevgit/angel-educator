@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    >
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <application
+        android:usesCleartextTraffic="true"
+        android:name=".EducatorApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EducatorApp" >
+
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="true" />
+        <activity android:name=".StudentDashboard.StudentDashboardActivity"  />
+        <activity android:name=".TeacherDashboard.TeacherDashboardActivity" />
+        <activity android:name=".Reuseable.NotificationActivity"/>
+<!--        <activity android:name=".AdminDashboard.UserActivity"/>-->
+        <activity android:name=".auth.RegisterActivity"/>
+        <activity android:name=".AdminDashboard.AdminDashboardActivity"/>
+        <activity android:name=".StudentDashboard.BatchFragment.StudentBatchDetailActivity" />
+        <activity android:name=".Reuseable.EditProfileActivity" />
+        <activity android:name=".TeacherDashboard.BatchFragment.TeacherBatchDetailActivity"/>
+        <activity android:name=".TeacherDashboard.BatchFragment.MarkAttendanceActivity" />
+        <activity android:name=".StudentDashboard.DrawerLayout.StudentPayments"/>
+        <activity android:name=".Reuseable.SettingsActivity"/>
+        <activity android:name=".TeacherDashboard.DrawerLayout.TeacherVideosActivity"/>
+        <activity android:name=".TeacherDashboard.DrawerLayout.TeacherTestActivity"/>
+        <activity android:name=".TeacherDashboard.DrawerLayout.TeacherLiveActivity"/>
+        <activity android:name=".TeacherDashboard.DrawerLayout.TeacherAnnouncementsActivity"/>
+        <activity android:name="com.example.educatorapp.TeacherDashboard.DrawerLayout.TeacherAssignmentActivity" />
+        <activity android:name="com.example.educatorapp.StudentDashboard.DrawerLayout.OfflineDownloads" />
+        <activity android:name="com.example.educatorapp.StudentDashboard.DrawerLayout.FreeMaterial" />
+        <activity android:name="com.example.educatorapp.StudentDashboard.DrawerLayout.StudentTestimonal" />
+        <activity
+            android:name="com.example.educatorapp.LauncherActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>
